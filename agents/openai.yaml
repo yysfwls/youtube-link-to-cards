@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube 卡片拆解"
+  short_description: "把 YouTube 视频拆成 6–10 张小红书 3:4 卡片并打包下载"
+  default_prompt: "当我分享 YouTube 链接时，先输出 6–10 张卡片的文字结构，确认后生成 3:4 竖屏（1080×1440 px）首图与可视化内页，并打包全部图片。"
